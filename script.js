@@ -17,6 +17,11 @@ async function loadConfig() {
     const response = await fetch('config.json');
     config = await response.json();
     console.log('Configuration loaded successfully');
+    
+    // Update page title if crushName is provided
+    if (config.crushName && config.crushName.trim() !== '') {
+      document.title = `${config.crushName} Will you go out with me? 🥹`;
+    }
   } catch (error) {
     console.log('Config loading error:', error);
     console.log('Email notifications will be disabled');

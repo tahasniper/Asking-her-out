@@ -25,15 +25,16 @@ Want to know when they accept? Set up email notifications:
    - Create a form and copy your access key
 
 2. **Configure email**:
-   - Copy `config.example.json` to `config.json`
+   - Edit `config.json`
    - Replace `YOUR_WEB3FORMS_ACCESS_KEY_HERE` with your actual key
    - Set your email address in Web3Forms dashboard
 
 3. **Done!** You'll get emails when they select date activities
 
-### Example config.json:
+### config.json format:
 ```json
 {
+  "crushName": "Their Name Here",
   "web3forms": {
     "accessKey": "your-actual-key-here",
     "fromName": "Date App Notification",
@@ -54,7 +55,7 @@ Want to know when they accept? Set up email notifications:
 - `index.html` - Main page
 - `style.css` - Styling  
 - `script.js` - Interactive features
-- `config.json` - Your email settings (create from example)
+- `config.json` - Your email and personalization settings
 - `*.gif` - Animation files
 
 ---

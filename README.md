@@ -19,15 +19,16 @@ A fun interactive web app that makes it nearly impossible to say "No" to a date 
 
 Want to know when they accept? Set up email notifications:
 
-1. **Get Web3Forms account**:
+1. **Get Web3Forms access key**:
    - Go to https://web3forms.com
-   - Sign up for free
-   - Create a form and copy your access key
+   - Enter your email address
+   - Get your free access key instantly (no signup required)
 
-2. **Configure email**:
+2. **Configure your app**:
    - Edit `config.json`
+   - Add your crush's name to `crushName` (optional)
    - Replace `YOUR_WEB3FORMS_ACCESS_KEY_HERE` with your actual key
-   - Set your email address in Web3Forms dashboard
+   - Customize the `dateIdeas` array with your own ideas
 
 3. **Done!** You'll get emails when they select date activities
 
@@ -35,6 +36,11 @@ Want to know when they accept? Set up email notifications:
 ```json
 {
   "crushName": "Their Name Here",
+  "dateIdeas": [
+    "Cook dinner together",
+    "Go for a walk",
+    "Watch a movie"
+  ],
   "web3forms": {
     "accessKey": "your-actual-key-here",
     "fromName": "Date App Notification",
